@@ -4,7 +4,7 @@ Welcome to the homebridge-mqtt wiki!
 
 **Example: Temperature Sensor ds18b20**
 
-1. Install [ESP Easy](http://www.esp8266.nu/index.php/Main_Page)
+1. Install [ESP Easy](http://www.esp8266.nu/index.php/Main_Page), Build 108 or newer.
 
 2. Open ESP Easy and add a Device:
 
@@ -15,9 +15,9 @@ Delay: 300
 Value Name 1: temperature
 ```
 
-3. In `Tools > Advanced`select Rules
+3. In `Tools > Advanced` select Rules.
 
-4. Open the tab Rules and add this code:
+4. Open the tab `Rules` and add this code:
 
 ```
 on ds18b20#temperature do
