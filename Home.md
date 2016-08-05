@@ -4,9 +4,9 @@ Welcome to the homebridge-mqtt wiki!
 
 **Example: Temperature Sensor ds18b20**
 
-1. Install [ESP Easy](http://www.esp8266.nu/index.php/Main_Page), Build 108 or newer.
+* Install [ESP Easy](http://www.esp8266.nu/index.php/Main_Page), Build 108 or newer.
 
-2. Open ESP Easy and add a Device:
+* Open ESP Easy and add a Device:
 
 ```
 Device: Temperature - DS18b20
@@ -15,9 +15,11 @@ Delay: 300
 Value Name 1: temperature
 ```
 
-3. In `Tools > Advanced` select Rules.
+note: the temperature value is sent all 300 seconds, change the setting as required.
 
-4. Open the tab `Rules` and add this code:
+* In `Tools > Advanced` select Rules.
+
+* Open the tab `Rules` and add this code:
 
 ```
 on ds18b20#temperature do
@@ -25,7 +27,7 @@ on ds18b20#temperature do
 endon
 ```
 
-5. Add the accessory to homebridge-mqtt e.g. with node-red:
+* Add the accessory to homebridge-mqtt e.g. with [node-red](http://flows.nodered.org/):
 
 ```
 topic: homebridge/to/add
