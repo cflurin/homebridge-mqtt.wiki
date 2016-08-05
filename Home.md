@@ -34,4 +34,8 @@ topic: homebridge/to/add
 payload: {"name":"esp_temp","service":"TemperatureSensor"}
 ```
 
-
+or use mosquitto_sub:
+```
+musquitto_pub -h 127.0.0.1 -t homebridge/to/add -m '{"name":"esp_temp","service":"TemperatureSensor"}'
+```
+Replace `127.0.0.1` with the ip-address of your mqtt broker.
