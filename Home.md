@@ -15,7 +15,7 @@ Delay: 300
 Value Name 1: temperature
 ```
 
-note: the temperature value is sent all 300 seconds, change the setting as required.
+note: the temperature value is sent with an interval of 300 seconds, change the setting as required.
 
 * In `Tools > Advanced` select Rules.
 
