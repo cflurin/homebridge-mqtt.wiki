@@ -34,7 +34,7 @@ topic: homebridge/to/add
 payload: {"name":"esp_temp","service":"TemperatureSensor"}
 ```
 
-or use mosquitto_sub:
+or use `mosquitto_pub`:
 ```
 musquitto_pub -h 127.0.0.1 -t homebridge/to/add -m '{"name":"esp_temp","service":"TemperatureSensor"}'
 ```
