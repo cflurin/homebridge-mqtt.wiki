@@ -17,7 +17,7 @@ Value Name 1: temperature
 
 note: the temperature value is sent with an interval of 300 seconds, change the setting as required.
 
-* In `Tools > Advanced` select Rules.
+* Go to Tools/Advanced and check the Rules checkbox, to enable Rules.
 
 * Open the tab `Rules` and add this code:
 
