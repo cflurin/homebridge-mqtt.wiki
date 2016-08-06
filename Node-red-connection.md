@@ -23,7 +23,9 @@ payload: {"name":"office_lamp","characteristic":"On","value":false}
 ```
 topic: homebridge/from/#
 ````
-* To test this example flow copy the code and import it into node-red:
+* To test this example flow copy the code and import it into node-red.
+
+Replace `127.0.0.1` with the ip-address of your broker. 
 
 ```javascript
 [{
@@ -44,7 +46,7 @@ topic: homebridge/from/#
 	"z": "3ad54feb.9f331",
 	"name": "add office_lamp",
 	"topic": "",
-	"payload": "{\"name\":\"office_temp\",\"service\":\"TemperatureSensor\"}",
+	"payload": "{\"name\":\"office_lamp\",\"service\":\"Switch\"}",
 	"payloadType": "json",
 	"repeat": "",
 	"crontab": "",
@@ -72,7 +74,7 @@ topic: homebridge/from/#
 	"z": "3ad54feb.9f331",
 	"name": "office_lamp on",
 	"topic": "",
-	"payload": "{\"name\":\"nr_temp\", \"characteristic\":\"CurrentTemperature\",\"value\": 20.5}",
+	"payload": "{\"name\":\"office_lamp\",\"characteristic\":\"On\",\"value\": true}",
 	"payloadType": "json",
 	"repeat": "",
 	"crontab": "",
@@ -88,7 +90,7 @@ topic: homebridge/from/#
 	"z": "3ad54feb.9f331",
 	"name": "office_lamp off",
 	"topic": "",
-	"payload": "{\"name\":\"nr_temp\", \"characteristic\":\"CurrentTemperature\",\"value\": 20.5}",
+	"payload": "{\"name\":\"office_lamp\",\"characteristic\":\"On\",\"value\": false}",
 	"payloadType": "json",
 	"repeat": "",
 	"crontab": "",
@@ -102,7 +104,7 @@ topic: homebridge/from/#
 	"id": "d6b85e12.ce3f5",
 	"type": "mqtt-broker",
 	"z": "3ad54feb.9f331",
-	"broker": "192.168.0.32",
+	"broker": "127.0.1.1",
 	"port": "1883",
 	"clientid": "",
 	"usetls": false,
@@ -119,7 +121,7 @@ topic: homebridge/from/#
 	"id": "2c2fd126.58c5ae",
 	"type": "mqtt-broker",
 	"z": "44735c9c.d8a4b4",
-	"broker": "192.168.0.32",
+	"broker": "127.0.0.1",
 	"port": "1883",
 	"clientid": "",
 	"usetls": false,
