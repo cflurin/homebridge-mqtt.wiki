@@ -2,7 +2,7 @@ The example-flow demonstrates a bi-directional communication between node-red an
 
 ![office_lamp](https://cloud.githubusercontent.com/assets/5056710/17457599/f101a8f6-5bfc-11e6-84b2-277879fc5657.jpg)
 
-* add the accessory office_temp
+* add the accessory office_lamp
 
 ```
 topic: homebridge/to/add
