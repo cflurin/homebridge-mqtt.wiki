@@ -1,4 +1,4 @@
-**Example: Temperature Sensor ds18b20**
+This example demonstrates a communication between an ESP8266 with a Temperature Sensor ds18b20 and homebridge-mqtt.
 
 * Install [ESP Easy](http://www.esp8266.nu/index.php/Main_Page), Build 108 or newer.
 
@@ -11,7 +11,7 @@ Delay: 300
 Value Name 1: temperature
 ```
 
-note: the temperature value is sent with an interval of 300 seconds, change the setting as required.
+**Note:** the temperature value is sent with an interval of 300 seconds, change the setting as required.
 
 * Go to Tools/Advanced and check the Rules checkbox, to enable Rules.
 
