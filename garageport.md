@@ -1,4 +1,4 @@
-this example shows how to use the service `Garage Door Opener`in node-red:
+This example shows how to use the service `Garage Door Opener`in node-red:
 
 ![garageport](https://cloud.githubusercontent.com/assets/5056710/19957153/68d996d6-a194-11e6-8c34-dabd32ae3c2e.png)
 `
