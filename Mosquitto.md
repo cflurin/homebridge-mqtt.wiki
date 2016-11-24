@@ -1,6 +1,6 @@
 ###Installation
 
-Dirst import the repository package signing key:
+First import the repository package signing key:
 ```sh
 wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key
 sudo apt-key add mosquitto-repo.gpg.key
