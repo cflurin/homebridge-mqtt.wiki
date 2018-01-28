@@ -8,4 +8,4 @@
 * error log
 * config.json
 * a small description
-* screenshoots if appropriate
+* screenshots if appropriate
