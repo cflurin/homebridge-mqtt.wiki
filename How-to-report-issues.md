@@ -1,7 +1,7 @@
 **Please provide following infos:**
 
 * Hardware
-* OS nad OS version
+* OS and OS version
 * node.js version
 * homebridge version
 * homebridge-mqtt version
